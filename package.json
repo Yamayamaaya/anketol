@@ -57,5 +57,12 @@
   "volta": {
     "node": "16.18.0",
     "yarn": "1.22.19"
+  },
+  "resolutions": {
+    "websocket-driver": "0.8.3",
+    "node-forge": "1.4.4",
+    "tar": "7.5.24",
+    "markdown-it": "14.3.3",
+    "install-artifact-from-github": "1.8.1"
   }
 }
